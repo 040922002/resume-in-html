@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibrant Professional Resume - [Your Name]</title>
+    <!-- Load a modern, clean font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS (Style) Section for Vibrant Design -->
+    <style>
+        /* Define Colors */
+        :root {
+            --primary-color: #4CAF50; /* A clean green for contrast */
+            --accent-color: #FFC107; /* Bright yellow/gold for highlights */
+            --text-dark: #212121;
+            --text-light: #555555;
+            --background-light: #f7f9fc;
+            --header-bg: #e0f2f1; /* Light mint background */
+        }
+
+        /* General Body and Font Settings */
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: var(--background-light); /* Soft, light background */
+            color: var(--text-dark);
+        }
+
+        /* Resume Container */
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff; /* White card background */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Stronger, attractive shadow */
+            border-radius: 12px; /* Nicer rounded corners */
+            padding: 30px 40px;
+        }
+
+        /* Headings */
+        h1, h2, h3 {
+            color: var(--primary-color); 
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em; 
+            font-weight: 800;
+            color: #1a7e48; /* Darker primary color for H1 */
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            padding-bottom: 5px;
+            border-bottom: 3px solid var(--accent-color); /* Vibrant accent line under section title */
+        }
+
+        h3 {
+            color: var(--text-dark);
+            font-size: 1.25em;
+            margin-top: 20px;
+            margin-bottom: 0;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            text-align: center;
+            font-size: 0.95em;
+            margin-bottom: 25px;
+            color: var(--text-light);
+        }
+        
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none; 
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: var(--accent-color); /* Colorful hover effect */
+        }
+        
+        /* Job/Education Styling */
+        .job-title-company {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        .job-title-company p {
+            font-style: italic;
+            color: var(--text-light);
+            font-size: 0.9em;
+            margin: 0;
+        }
+        .company-name {
+            font-weight: 600;
+            color: #000;
+        }
+
+        /* List Styling */
+        ul {
+            list-style-type: none; /* Remove default bullets */
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 15px;
+            color: var(--text-light);
+        }
+        
+        li::before {
+            content: '♦'; /* Use a custom, colorful diamond bullet */
+            color: var(--accent-color); 
+            position: absolute;
+            left: 0;
+            font-size: 0.8em;
+            line-height: 1.6;
+        }
+
+        /* Skills Styling */
+        .skills-section p {
+            padding: 10px 0;
+            border-top: 1px dashed var(--background-light);
+            margin-top: 10px;
+        }
+        .skills-section strong {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        /* Horizontal Rule */
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: var(--background-light);
+            margin: 35px 0 15px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+
+    <!-- Header -->
+    <h1>[Your Full Name]</h1>
+    <div class="contact-info">
+        <p>
+            **P:** [Your Phone Number] | 
+            **E:** <a href="mailto:[Your Email Address]">[Your Email Address]</a> | 
+            **L:** <a href="[Your LinkedIn URL]" target="_blank">LinkedIn Profile</a> |
+            **T:** [Your Town/City]
+        </p>
+    </div>
+
+    <hr> 
+
+    <!-- Summary/Objective -->
+    <h2>Summary</h2>
+    <p>
+        [Here you can write your professional summary. Focus on your key strengths, experience level, and career aspirations. Example: "Creative and analytical Product Designer with 7 years of experience specializing in user-centric mobile applications. Proven ability to lead cross-functional teams and drive 20% growth in user engagement."]
+    </p>
+
+    <hr>
+
+    <!-- Experience -->
+    <h2>Work Experience</h2>
+
+    <!-- First Job Details -->
+    <div class="job-title-company">
+        <h3>[Your Job Title] at <span class="company-name">[Previous Company Name]</span></h3>
+        <p>[Start Date] - [End Date] | [City, Country]</p>
+    </div>
+    <ul>
+        <li>Implemented a new marketing automation tool, which streamlined campaign delivery time by 30% and increased lead conversion by 12%.</li>
+        <li>Led the complete redesign of the company website, managing a budget of $[Amount] and a team of 4 designers and developers.</li>
+        <li>Received the "Innovator of the Year" award for successfully launching [Specific Project] six weeks ahead of schedule.</li>
+    </ul>
+
+    <!-- Second Job Details -->
+    <div class="job-title-company">
+        <h3>[Your Job Title] at <span class="company-name">[Older Company Name]</span></h3>
+        <p>[Start Date] - [End Date] | [City, Country]</p>
+    </div>
+    <ul>
+        <li>Developed and maintained core backend services using [Technology], handling over 1 million daily requests.</li>
+        <li>Mentored two junior team members, helping them achieve full project autonomy within six months.</li>
+    </ul>
+
+    <hr>
+
+    <!-- Education -->
+    <h2>Education</h2>
+
+    <div class="job-title-company">
+        <h3>[Name of Your Degree, e.g., M.Tech. Computer Science]</h3>
+        <p>[Year of Completion] | [City, Country]</p>
+    </div>
+    <p>[Institution Name]</p>
+    
+    <div class="job-title-company">
+        <h3>[Name of Older Degree, e.g., B.A. Economics]</h3>
+        <p>[Year of Completion] | [City, Country]</p>
+    </div>
+    <p>[Institution Name]</p>
+
+    <hr>
+
+    <!-- Skills -->
+    <h2>Skills</h2>
+    <div class="skills-section">
+        <p>
+            <strong>Technical:</strong> Java, Python, SQL, AWS, Docker, Kubernetes, Figma, Adobe XD<br>
+            <strong>Soft Skills:</strong> Leadership, Agile Methodologies, Cross-functional Communication, Problem Solving<br>
+            <strong>Languages:</strong> Hindi (Native), English (Fluent), Spanish (Conversational)
+        </p>
+    </div>
+
+    <hr>
+    
+    <!-- Projects (Optional) -->
+    <h2>Key Projects</h2>
+    <h3>[Project Name: Interactive Portfolio Site]</h3>
+    <p>A full-stack application built using **React** and **Node.js** to showcase design work. Implemented secure user authentication and a dynamic content management system.</p>
+
+</div>
+
+</body>
+</html>
